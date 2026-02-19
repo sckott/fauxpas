@@ -8,13 +8,13 @@
   "codeRepository": "https://github.com/sckott/fauxpas",
   "issueTracker": "https://github.com/sckott/fauxpas/issues",
   "license": "https://spdx.org/licenses/MIT",
-  "version": "0.5.2",
+  "version": "0.6.0",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "R",
     "url": "https://r-project.org"
   },
-  "runtimePlatform": "R version 4.2.3 (2023-03-15)",
+  "runtimePlatform": "R version 4.5.2 (2025-10-31)",
   "provider": {
     "@id": "https://cran.r-project.org",
     "@type": "Organization",
@@ -159,5 +159,5 @@
   },
   "applicationCategory": "Web",
   "keywords": ["http", "https", "API", "web-services", "curl", "errors", "error"],
-  "fileSize": "234.26KB"
+  "fileSize": "247.056KB"
 }
